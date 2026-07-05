@@ -15,7 +15,7 @@ export default function HomePage() {
   return (
     <main className="flex flex-col h-screen w-full">
       {/* minimal header */}
-      <header className="flex items-center justify-between px-4 py-2 border-b border-gray-200 bg-white">
+      <header className="flex items-center justify-between px-3 py-2 border-b border-gray-200 bg-white">
         <h1 className="text-lg font-bold text-gray-800">💊 MedStreak</h1>
         <div className="flex items-center gap-3 text-xs text-gray-500">
           <span className="flex items-center gap-1">
