@@ -121,3 +121,4 @@ export const medications: MedData[] = [
     badgeEmoji: "🔥",
   },
 ];
+// idk
